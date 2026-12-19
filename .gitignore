@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local database file (auto-seeded)
+/data
+
+# keep the env template
+!.env.example

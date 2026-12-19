@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="NEBULA">
+  <defs>
+    <linearGradient id="nb-gold" x1="8" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8E7B8"/>
+      <stop offset="0.45" stop-color="#C8A45C"/>
+      <stop offset="1" stop-color="#8A6A2C"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="32" rx="27" ry="10.5" fill="none" stroke="url(#nb-gold)" stroke-width="1.7" transform="rotate(-24 32 32)"/>
+  <path d="M32 8C33.4 23.4 36.6 28.8 52 32C36.6 35.2 33.4 40.6 32 56C30.6 40.6 27.4 35.2 12 32C27.4 28.8 30.6 23.4 32 8Z" fill="url(#nb-gold)"/>
+  <circle cx="53.5" cy="19.5" r="2.3" fill="#F8E7B8"/>
+</svg>
